@@ -7,7 +7,7 @@
 
     <div class="mobile-menu__inner">
         <a href="index.html" class="mobile-menu__logo">
-            <img src="assets/images/logo/logo.png" alt="Logo">
+            <img src="assets/images/logo/techinbox.png" alt="Logo">
         </a>
         <div class="mobile-menu__menu">
             <!-- Nav menu Start -->
@@ -525,43 +525,44 @@
       <!-- Menu End  -->
 
       <!-- Header Right start -->
-      <div class="d-lg-block d-none tw-ms-12">
-        <div class="d-flex align-items-center tw-gap-6 flex-shrink-0">
-          <div class="d-flex align-items-center tw-gap-1 d-lg-flex d-none">
-            <a
-              href="contact.html"
-              class="fw-semibold text-white text-decoration-underline tw-text-lg hover-underline-none"
-              >Let's Talk
-            </a>
-            <img
-              src="assets/images/icons/greettings-hand.png"
-              alt="Icon"
-              class="animate-hand-move tw-mb-2"
-            >
-          </div>
-          <span class="border-line tw-w-px tw-h-9 bg-white-54 d-lg-flex d-none"></span>
-          <div class="d-flex align-items-center tw-gap-2">
-            <a
-              href="tel:(234)534-890-11"
-              class="tw-w-9 tw-h-9 bg-main-two-600 text text-heading tw-text-xl d-flex justify-content-center align-items-center rounded-circle hover-bg-main-two-800 hover-text-heading"
-            >
-              <i class="ph-fill ph-phone"></i>
-            </a>
-            <a
-              href="tel:(234)534-890-11"
-              class="text-white fw-semibold tw-text-base hover-underline"
-              >(234) 534-890-11</a
-            >
-          </div>
-        </div>
-      </div>
-      <button
-        type="button"
-        class="toggle-mobileMenu leading-none d-lg-none ms-3 text-white tw-text-9"
+<div class="d-lg-block d-none tw-ms-12">
+  <div class="d-flex align-items-center tw-gap-6 flex-shrink-0">
+    <div class="d-flex align-items-center tw-gap-1 d-lg-flex d-none">
+      <a
+        href="contact.html"
+        class="fw-semibold text-white text-decoration-underline tw-text-lg hover-underline-none"
+        >Let's Talk
+      </a>
+      <img
+        src="assets/images/icons/greettings-hand.png"
+        alt="Icon"
+        class="animate-hand-move tw-mb-2"
       >
-        <i class="ph ph-list"></i>
-      </button>
-      <!-- Header Right End  -->
+    </div>
+    <span class="border-line tw-w-px tw-h-9 bg-white-54 d-lg-flex d-none"></span>
+    <div class="d-flex align-items-center tw-gap-2">
+      <a
+        href="tel:9860303985"
+        class="tw-w-9 tw-h-9 bg-main-two-600 text text-heading tw-text-xl d-flex justify-content-center align-items-center rounded-circle hover-bg-main-two-800 hover-text-heading"
+      >
+        <i class="ph-fill ph-phone"></i>
+      </a>
+      <a
+        href="tel:9860303985"
+        class="text-white fw-semibold tw-text-base hover-underline"
+        >9860303985</a
+      >
+    </div>
+  </div>
+</div>
+<button
+  type="button"
+  class="toggle-mobileMenu leading-none d-lg-none ms-3 text-white tw-text-9"
+>
+  <i class="ph ph-list"></i>
+</button>
+<!-- Header Right End  -->
+
     </nav>
   </div>
 </header>

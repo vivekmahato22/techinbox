@@ -1,5 +1,4 @@
-
-        <!-- ==================== Footer Start Here ==================== -->
+<!-- ==================== Footer Start Here ==================== -->
 <footer class="footer position-relative z-1 bg-black overflow-hidden mt-auto">
   <div class="animated-bg flowmap-deformation-wrapper" data-bg="assets/images/bg/footer-gradient-bg.png"
     data-bg-width="1920" data-bg-height="848"></div>
@@ -9,22 +8,25 @@
 
     <div class="container container-two pointer-events-auto">
       <div class="row gy-5 z-1 position-relative">
-        <div class="col-xl-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="0">
+        <div class="col-xl-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="0" style="padding-right: 60px;">
           <a href="index.html" class="">
-            <img src="assets/images/logo/logo.png" alt="Logo">
+            <img src="assets/images/logo/logo.png" alt="Logo" style="max-width: 180px;">
           </a>
-          <div class="tw-mt-14 d-flex align-items-center tw-gap-4 animation-item">
-            <img src="assets/images/icons/headphone-icon.png" alt="Headphone" class="animate__bounce">
+          <div class="tw-mt-14 d-flex align-items-start tw-gap-4 animation-item">
+            <img src="assets/images/icons/headphone-icon.png" alt="Headphone" class="animate__bounce" style="width: 48px; flex-shrink: 0;">
             <div class="">
-              <span class="d-block tw-text-lg text-neutral-300 tw-mb-1">For Support:
-              </span>
-              <h5 class="text-white">
-                <a href="tel:(635)5254250" class="text-white hover-underline hover-text-main-two-600">(635) 525-4250</a>
+              <span class="d-block tw-text-lg text-neutral-300 tw-mb-1">For Support:</span>
+              <h5 class="text-white mb-0">
+                <a href="tel:9860303985" class="text-white hover-underline hover-text-main-two-600">9860303985</a>
               </h5>
             </div>
           </div>
+          <p class="text-neutral-300 tw-mt-6 tw-text-lg tw-leading-relaxed mb-0" style="max-width: 85%;">
+            Tech In Box is a digital solutions company specializing in website development, SEO, digital marketing, branding, and IT services. We help businesses grow online with modern design, smart strategies, and result-driven marketing.
+          </p>
         </div>
-        <div class="col-xl-8">
+        
+        <div class="col-xl-8 ps-xl-5">
           <div class="tw-mb-15" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
             <form action="#" class="form-submit d-flex tw-gap-4 flex-sm-row flex-column">
               <div class="position-relative flex-grow-1">
@@ -47,75 +49,62 @@
             </form>
             <p class="text-neutral-400 tw-mt-5">
               By subscribing, you're accept
-              <a href="javascript:void(0)" class="text-white hover-underline hover-text-white text-capitalize">Privacy
-                Policy</a>
+              <a href="javascript:void(0)" class="text-white hover-underline hover-text-white text-capitalize">Privacy Policy</a>
             </p>
           </div>
+          
           <div class="row gy-5">
             <div class="col-lg-3 col-sm-6 col-xs-6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
               <div class="">
-                <h5 class="cursor-big text-white tw-mb-8 fw-semibold">
-                  Our Service
-                </h5>
+                <h5 class="cursor-big text-white tw-mb-8 fw-semibold">Our Service</h5>
                 <ul class="d-flex flex-column tw-gap-4">
                   <li>
-                    <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Keyword
-                      Research</a>
+                    <a href="https://techinbox.in/seo-services-in-nagpur/"
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">SEO Services</a>
                   </li>
                   <li>
-                    <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">
-                      On-Page SEO</a>
+                    <a href="https://techinbox.in/social-media-marketing-in-nagpur/"
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Social Media Marketing</a>
                   </li>
                   <li>
-                    <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">SEO
-                      Content</a>
+                    <a href="https://techinbox.in/ppc-services-in-nagpur/"
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Google Ads & PPC Services</a>
                   </li>
                   <li>
-                    <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Local SEO
-                      Solutions</a>
+                    <a href="https://techinbox.in/website-development-in-nagpur/"
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Website Development</a>
                   </li>
                 </ul>
               </div>
             </div>
+            
             <div class="col-lg-3 col-sm-6 col-xs-6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
               <div class="">
-                <h5 class="cursor-big text-white tw-mb-8 fw-semibold">
-                  Company info
-                </h5>
+                <h5 class="cursor-big text-white tw-mb-8 fw-semibold">Company info</h5>
                 <ul class="d-flex flex-column tw-gap-4">
                   <li>
                     <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Our Support
-                    </a>
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Our Support</a>
                   </li>
                   <li>
                     <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">System
-                      Status
-                    </a>
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">System Status</a>
                   </li>
                   <li>
                     <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Knowledge
-                      base</a>
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Knowledge base</a>
                   </li>
                   <li>
                     <a href="javascript:void(0)"
-                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Blog &
-                      News</a>
+                      class="text-white hover-text-white hover-underline line-clamp-1 hover--translate-y-1">Blog & News</a>
                   </li>
                 </ul>
               </div>
             </div>
+            
             <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
               <div class="">
-                <h5 class="cursor-big text-white tw-mb-8 fw-semibold">
-                  Contact Us
-                </h5>
+                <h5 class="cursor-big text-white tw-mb-8 fw-semibold">Contact Us</h5>
                 <div class="d-flex flex-column tw-gap-56-px">
                   <div class="d-flex align-items-start tw-gap-5 animation-item">
                     <span class="d-flex tw-text-3xl text-main-600 tw-mt-205 flex-shrink-0">
@@ -123,8 +112,8 @@
                     </span>
                     <div class="">
                       <h5 class="text-white">Email us</h5>
-                      <a href="mailto:support@seo7.com"
-                        class="text-white d-block mb-0 hover-text-main-two-600 hover-underline tw-text-lg">support@seo7.com</a>
+                      <a href="mailto:help@techinbox.in"
+                        class="text-white d-block mb-0 hover-text-main-two-600 hover-underline tw-text-lg">help@techinbox.in</a>
                     </div>
                   </div>
                   <div class="d-flex align-items-start tw-gap-5 animation-item">
@@ -133,10 +122,11 @@
                     </span>
                     <div class="">
                       <h5 class="text-white">Location</h5>
-                      <p class="text-white d-block mb-0 hover-text-whitetw-text-lg">
-                        Office: 2220 Plymouth R02 Road, Hopkins, Minnesota(MN),
-                        UK
-                      </p>
+                      <a href="https://www.google.com/maps/place/Tech+In+Box+-+Digital+Marketing+Company+%26+SEO+Services+In+Nagpur/@21.1873057,79.0178754,12.1z/data=!4m6!3m5!1s0x3bd4bfbccd1dd535:0xbf8ea636b84a61a4!8m2!3d21.1706574!4d79.0960489!16s%2Fg%2F11m5z9vbrr?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                         target="_blank"
+                         class="text-white d-block mb-0 hover-text-main-two-600 hover-underline tw-text-lg">
+                        Office: 10 No, Puliya Square, Satpratap Complex, Kamptee Rd, opp. to Gulati Petrol Pump, Nagpur, Maharashtra 440014
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -153,28 +143,30 @@
     <div class="container container-two pointer-events-auto">
       <div class="d-flex align-items-center justify-content-between tw-gap-4 flex-wrap">
         <p class="text-white text-line-1 fw-normal">
-          Copyright &copy; SEO7 2025 . All rights reserved, Wowtheme7
+          © 2025 Tech In Box. All rights reserved. Designed & Created by Tech In Box.
         </p>
         <ul class="d-flex align-items-center tw-gap-305">
           <li>
-            <a href="https://www.facebook.com"
+            <a href="https://www.facebook.com/people/Tech-In-Box/61557128826586/?rdid=hkvGymhFiocTEarT&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GWwhpZYDL%2F"
               class="text-white tw-w-10 tw-h-10 bg-yellow-950 rounded-circle d-flex justify-content-center align-items-center tw-text-base tw-leading-none hover-bg-main-two-600 hover-text-heading active-scale-09"><i
                 class="ph-bold ph-facebook-logo"></i></a>
           </li>
           <li>
-            <a href="https://www.twitter.com"
-              class="text-white tw-w-10 tw-h-10 bg-yellow-950 rounded-circle d-flex justify-content-center align-items-center tw-text-base tw-leading-none hover-bg-main-two-600 hover-text-heading active-scale-09">
-              <i class="ph-bold ph-twitter-logo"></i></a>
+            <a href="https://www.youtube.com/@techinboxofficial"
+               class="text-white tw-w-10 tw-h-10 bg-yellow-950 rounded-circle d-flex justify-content-center align-items-center tw-text-base tw-leading-none hover-bg-main-two-600 hover-text-heading active-scale-09">
+              <i class="ph-bold ph-youtube-logo"></i>
+            </a>
           </li>
           <li>
-            <a href="https://www.linkedin.com"
+            <a href="https://www.instagram.com/techin.box/?igsh=MTR6bDVjeTNzZDNjYw%3D%3D#"
               class="text-white tw-w-10 tw-h-10 bg-yellow-950 rounded-circle d-flex justify-content-center align-items-center tw-text-base tw-leading-none hover-bg-main-two-600 hover-text-heading active-scale-09"><i
                 class="ph-bold ph-instagram-logo"></i></a>
           </li>
           <li>
-            <a href="https://www.pinterest.com"
-              class="text-white tw-w-10 tw-h-10 bg-yellow-950 rounded-circle d-flex justify-content-center align-items-center tw-text-base tw-leading-none hover-bg-main-two-600 hover-text-heading active-scale-09"><i
-                class="ph-bold ph-pinterest-logo"></i></a>
+            <a href="https://www.linkedin.com/company/techinbox/"
+               class="text-white tw-w-10 tw-h-10 bg-yellow-950 rounded-circle d-flex justify-content-center align-items-center tw-text-base tw-leading-none hover-bg-main-two-600 hover-text-heading active-scale-09">
+              <i class="ph-bold ph-linkedin-logo"></i>
+            </a>
           </li>
         </ul>
       </div>
@@ -220,7 +212,5 @@
 <!-- main js -->
 <script src="assets/js/main.js"></script>
 
-
 </body>
-
 </html>
